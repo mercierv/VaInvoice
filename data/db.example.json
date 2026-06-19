@@ -1,0 +1,18 @@
+{
+  "categories": [
+    { "id": "1", "name": "Web Development", "description": "Frontend & backend development services" },
+    { "id": "2", "name": "Consulting", "description": "Strategy and advisory services" },
+    { "id": "3", "name": "Design", "description": "UI/UX and graphic design" }
+  ],
+  "invoices": [],
+  "settings": {
+    "companyName": "Your Company",
+    "companyAddress": "Rue de la Gare 1, 1630 Bulle, Switzerland",
+    "companyEmail": "contact@yourcompany.ch",
+    "companyPhone": "+41 26 000 00 00",
+    "vatNumber": "CHE-000.000.000 MWST",
+    "currency": "CHF",
+    "defaultPaymentTerms": 30,
+    "invoicePrefix": "INV"
+  }
+}
